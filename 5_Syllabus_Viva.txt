@@ -1,0 +1,1344 @@
+DSA USING PYTHON - SYLLABUS VIVA (71 TOPICS, TOPIC-WISE)
+========================================================
+
+
+######################################################################
+  PYTHON BASICS
+######################################################################
+
+1. Python, Variables and Data Types
+------------------------------------------------------------
+SAY THIS TO MAM:
+    Python is an easy programming language. A variable is a name that stores a value, and a
+    data type tells what kind of value it is.
+
+UNDERSTAND IT SIMPLY:
+    Think of a variable as a labelled box. The label is the name (age) and the thing inside
+    is the value (20). The type tells what is inside: whole number (int), decimal number
+    (float), text (string) or True/False (boolean). Python finds the type by itself.
+
+EXAMPLE:
+    age = 20 is a whole number. name = "Asha" is text.
+
+
+2. List, Tuple, Set, Dictionary
+------------------------------------------------------------
+SAY THIS TO MAM:
+    These are four built-in ways in Python to keep many values together.
+
+UNDERSTAND IT SIMPLY:
+    List is a shopping list: ordered, and you can change it. Tuple is a locked list: you can
+    read it but not change it. Set is a bag of unique items: no repeats, no order.
+    Dictionary is a phone book: you find a value using its key (the name).
+
+EXAMPLE:
+    List [1,2,3], Tuple (1,2,3), Set {1,2,3}, Dictionary {"name":"Asha"}.
+
+
+3. Operators and Expressions
+------------------------------------------------------------
+SAY THIS TO MAM:
+    Operators are symbols that work on values. An expression is values and operators
+    together that give one result.
+
+UNDERSTAND IT SIMPLY:
+    Arithmetic operators do maths (add, subtract). Comparison operators compare two values
+    and say True or False. Logical operators (and, or, not) join conditions. Python solves
+    the expression and gives one answer.
+
+EXAMPLE:
+    5 + 3 gives 8. Is marks greater than 40? gives True or False.
+
+
+4. Conditional and Looping Statements
+------------------------------------------------------------
+SAY THIS TO MAM:
+    Conditions let a program take decisions. Loops let it repeat work.
+
+UNDERSTAND IT SIMPLY:
+    A condition (if, elif, else) is a fork in the road: if marks are 40 or more print Pass,
+    else print Fail. A loop (for, while) repeats the same job again and again, without
+    writing it again.
+
+EXAMPLE:
+    Check every student's marks one by one and print Pass or Fail.
+
+
+5. Functions and User-Defined Functions
+------------------------------------------------------------
+SAY THIS TO MAM:
+    A function is a block of code that does one job and can be used many times. A user-
+    defined function (UDF) is one that the programmer writes.
+
+UNDERSTAND IT SIMPLY:
+    A function is a small machine: input goes in, it does a job, output comes out. You build
+    it once and use it many times. print and len are ready-made machines. When you make your
+    own using def, it is a UDF.
+
+EXAMPLE:
+    A function add takes 2 and 3 and gives back 5.
+
+
+6. OOP, Class and Object
+------------------------------------------------------------
+SAY THIS TO MAM:
+    OOP means Object-Oriented Programming. A class is a blueprint and an object is the real
+    thing made from it.
+
+UNDERSTAND IT SIMPLY:
+    OOP keeps data and the actions on that data together in one package. A class is the
+    house design on paper. An object is an actual house built from that design. One design
+    can build many houses.
+
+EXAMPLE:
+    Student is a class. Asha and Ravi are two objects.
+
+
+7. Inheritance, Encapsulation, Polymorphism
+------------------------------------------------------------
+SAY THIS TO MAM:
+    Inheritance is reusing another class. Encapsulation is packing data with its methods and
+    protecting it. Polymorphism is one name working in many ways.
+
+UNDERSTAND IT SIMPLY:
+    Inheritance: a child gets features from its parent, so we do not write them again.
+    Encapsulation: like a medicine capsule, everything is packed and the inside is
+    protected. Polymorphism: poly means many; the same action draw() draws a circle for a
+    circle and a square for a square.
+
+EXAMPLE:
+    Car gets wheels from Vehicle. Bank balance is hidden inside Account.
+
+
+
+######################################################################
+  DATA STRUCTURE BASICS, ARRAY, POLYNOMIAL, SPARSE MATRIX
+######################################################################
+
+8. Data Structure and Algorithm
+------------------------------------------------------------
+SAY THIS TO MAM:
+    A data structure is a way of arranging data in memory so it can be used easily. An
+    algorithm is a step-by-step method to solve a problem.
+
+UNDERSTAND IT SIMPLY:
+    Think of a kitchen. The data structure is how things are arranged: spices in a rack,
+    plates in a pile. The algorithm is the recipe, the steps you follow. Good arrangement
+    plus good steps make a good program.
+
+EXAMPLE:
+    Data structure: a list of marks. Algorithm: steps to find the highest mark.
+
+
+9. Abstract Data Type (ADT)
+------------------------------------------------------------
+SAY THIS TO MAM:
+    An ADT tells what a data structure can do, but not how it is built inside.
+
+UNDERSTAND IT SIMPLY:
+    Think of a TV remote. You know the buttons but not the circuit inside. An ADT only lists
+    the allowed operations. The same ADT can be built in different ways inside, for example
+    with an array or with a linked list.
+
+EXAMPLE:
+    Stack ADT: push, pop, peek. Queue ADT: enqueue, dequeue.
+
+
+10. Array
+------------------------------------------------------------
+SAY THIS TO MAM:
+    An array stores same-type items one after another in memory, and each item has a
+    position number called an index.
+
+UNDERSTAND IT SIMPLY:
+    Think of a row of numbered lockers. If you know the number, you go straight to that
+    locker, so reading is very fast. The weak points: the size is fixed, and adding or
+    removing in the middle means shifting many items.
+
+EXAMPLE:
+    Marks of five students in one array. Index 0 is the first student.
+
+DIAGRAM (Each box has an index (position number). Index starts at 0.):
+    [10] [20] [30] [40] [50]
+     0    1    2    3    4     (index)
+
+
+11. Polynomial using Arrays (Add and Multiply)
+------------------------------------------------------------
+SAY THIS TO MAM:
+    A polynomial has terms with a coefficient (number) and a power. In an array, the
+    position is the power and the value is the coefficient.
+
+UNDERSTAND IT SIMPLY:
+    Take 3x squared + 2x + 5. The numbers 3, 2, 5 are coefficients; the powers are 2, 1, 0.
+    To add two polynomials, add the numbers that have the same power. To multiply, multiply
+    every term of the first with every term of the second, add their powers, then combine
+    like terms.
+
+EXAMPLE:
+    Adding 2x + 3 and 4x + 1 gives 6x + 4.
+
+DIAGRAM (3x^2 + 2x + 5 stored in an array: position = power, value = coefficient.):
+    [5] [2] [3]
+    x^0 x^1 x^2   (index)
+
+
+12. Sparse Matrix and Addition
+------------------------------------------------------------
+SAY THIS TO MAM:
+    A sparse matrix is a table where most values are zero, so we store only the non-zero
+    values to save memory.
+
+UNDERSTAND IT SIMPLY:
+    Imagine a huge attendance sheet where almost everyone is absent. Writing zero everywhere
+    wastes space, so we note only the useful entries: row, column and value. To add two
+    sparse matrices, find entries at the same row and column and add them. Entries found in
+    only one matrix are copied as they are.
+
+EXAMPLE:
+    Row 1, column 2 has 3 in one matrix and 4 in the other. The answer has 7 there.
+
+
+
+######################################################################
+  ALGORITHM ANALYSIS, SORTING AND SEARCHING
+######################################################################
+
+13. Algorithm Analysis: Big-O, Time and Space, Best/Worst/Average
+------------------------------------------------------------
+SAY THIS TO MAM:
+    Algorithm analysis means checking how fast an algorithm is and how much memory it uses
+    when the input gets bigger.
+
+UNDERSTAND IT SIMPLY:
+    Time complexity: how running time grows as data grows. Space complexity: how memory use
+    grows. Big-O describes the worst growth, like a speed limit the algorithm will not
+    cross. Best case is the luckiest situation, worst case is the unluckiest, average case
+    is the normal one.
+
+EXAMPLE:
+    Searching a name in a phone list: best case, it is on page 1. Worst case, it is on the
+    last page.
+
+
+14. Bubble Sort
+------------------------------------------------------------
+SAY THIS TO MAM:
+    Bubble Sort compares neighbouring items and swaps them if they are in the wrong order,
+    and repeats this again and again.
+
+UNDERSTAND IT SIMPLY:
+    Imagine bubbles rising in water. In each round, the biggest item moves step by step to
+    the end, like the biggest bubble reaching the top. After round 1 the biggest is in
+    place, after round 2 the second biggest, and so on. Very easy, but slow for big lists.
+
+EXAMPLE:
+    3,1,2 becomes 1,3,2 and then 1,2,3.
+
+DIAGRAM (Bubble sort: neighbours are swapped until the list is sorted.):
+    [ 3  1  2 ]
+       |
+       v
+    [ 1  3  2 ]
+       |
+       v
+    [ 1  2  3 ]
+
+
+15. Insertion Sort
+------------------------------------------------------------
+SAY THIS TO MAM:
+    Insertion Sort takes one item at a time and puts it in the right place inside the
+    already sorted part.
+
+UNDERSTAND IT SIMPLY:
+    This is how you arrange playing cards in your hand. You pick a new card and slide it
+    into the right place among the cards you already hold. The left side is always sorted.
+    Good for small or almost-sorted lists.
+
+EXAMPLE:
+    Sorted part 1,3. New item 2 goes in between: 1,2,3.
+
+DIAGRAM (Insertion sort: each new item slides into its place in the sorted part (like playing cards).):
+    [ 5  3  4 ]
+       |
+       v
+    [ 3  5  4 ]
+       |
+       v
+    [ 3  4  5 ]
+
+
+16. Shell Sort
+------------------------------------------------------------
+SAY THIS TO MAM:
+    Shell Sort is an improved insertion sort. It first compares items that are far apart,
+    then slowly reduces the gap to one.
+
+UNDERSTAND IT SIMPLY:
+    Insertion sort is slow when a small item sits far away at the end, because it moves one
+    step at a time. Shell sort takes big jumps first (gap 4, then 2, then 1). By the time
+    the gap is 1, the list is almost sorted, so the last step is quick.
+
+EXAMPLE:
+    A list of 8 items sorted with gaps 4, 2, 1.
+
+
+17. Quick Sort
+------------------------------------------------------------
+SAY THIS TO MAM:
+    Quick Sort picks a pivot, puts smaller items on its left and bigger items on its right,
+    then repeats on both sides.
+
+UNDERSTAND IT SIMPLY:
+    It uses divide and conquer. Choose a pivot like choosing a leader. Smaller people stand
+    on the left, bigger on the right. Now the leader is in its final place. Do the same for
+    the left group and the right group. Usually very fast.
+
+EXAMPLE:
+    List 4,1,3,5,2 with pivot 3: left group 1,2 and right group 4,5.
+
+DIAGRAM (Quick sort: smaller items go left of the pivot, bigger items go right.):
+    pivot 3
+    +-- 1, 2
+    +-- 4, 5
+    (top = root; indented lines are children)
+
+
+18. Merge Sort
+------------------------------------------------------------
+SAY THIS TO MAM:
+    Merge Sort splits the list into halves, sorts each half, and then merges the halves into
+    one sorted list.
+
+UNDERSTAND IT SIMPLY:
+    Also divide and conquer. Keep cutting the list in half until each piece has one item
+    (one item is already sorted). Then join the pieces back, always taking the smaller front
+    item. It is always fast, but needs extra space for the pieces.
+
+EXAMPLE:
+    Merging 1,4 and 2,3 gives 1,2,3,4.
+
+DIAGRAM (Merge sort: keep splitting in halves, then join the halves back in sorted order.):
+    1 4 2 3
+    +-- 1 4
+    |   +-- 1
+    |   +-- 4
+    +-- 2 3
+        +-- 2
+        +-- 3
+    (top = root; indented lines are children)
+
+
+19. Linear Search and Binary Search
+------------------------------------------------------------
+SAY THIS TO MAM:
+    Linear Search checks items one by one. Binary Search checks the middle of a sorted list
+    and throws away half each time.
+
+UNDERSTAND IT SIMPLY:
+    Linear search is like checking every page of a book to find a name; it works on any list
+    but is slow for big lists. Binary search is like finding a word in a dictionary: open
+    the middle, decide if your word is before or after, ignore the other half, repeat. Very
+    fast, but the list must be sorted first.
+
+EXAMPLE:
+    Find 20 in 10,20,30: binary search looks at the middle item 20 and finishes at once.
+
+DIAGRAM (Binary search for 30: look at the middle (highlighted) first and throw away half of the list.):
+    [10] [20] [>30<] [40] [50]
+     0    1     2     3    4     (index)
+
+
+
+######################################################################
+  LINKED LIST
+######################################################################
+
+20. List as a Data Structure (List vs Array)
+------------------------------------------------------------
+SAY THIS TO MAM:
+    A list is an ordered collection of items. A Python list can hold different types and can
+    grow. An array holds same-type items of fixed size.
+
+UNDERSTAND IT SIMPLY:
+    An array is a train with fixed coaches of the same kind. A Python list is flexible: it
+    can hold numbers, text and even other lists together, and you can add or remove freely.
+
+EXAMPLE:
+    List: 1, "Asha", 3.5 together. Array: only numbers of one type.
+
+
+21. Linked List, Node and Pointers
+------------------------------------------------------------
+SAY THIS TO MAM:
+    A linked list is a chain of nodes. Each node stores data and the address of the next
+    node.
+
+UNDERSTAND IT SIMPLY:
+    Think of a treasure hunt. Each clue (node) has some information and tells you where the
+    next clue is. The first clue is the head. To reach the third clue you must go through
+    the first and second. The last node points to None, which means the chain ended. The
+    head is the outside (external) pointer; the next links inside nodes are the internal
+    pointers.
+
+EXAMPLE:
+    Head, then 10, then 20, then None, like train coaches joined together.
+
+DIAGRAM (Head points to the first node. Each node has data and a link to the next. The last link is None.):
+    HEAD --> [10|*] --> [20|*] --> [30|*] --> None
+
+
+22. Singly Linked List
+------------------------------------------------------------
+SAY THIS TO MAM:
+    In a singly linked list every node has one link, pointing to the next node.
+
+UNDERSTAND IT SIMPLY:
+    You can walk in one direction only, forward from the head to the end. You cannot go back
+    because a node does not know who is behind it. It is the simplest type and uses the
+    least memory for links.
+
+EXAMPLE:
+    10, then 20, then 30, then None.
+
+DIAGRAM (Singly linked list: one link per node, you can only go forward.):
+    HEAD --> [10|*] --> [20|*] --> [30|*] --> None
+
+
+23. Doubly Linked List
+------------------------------------------------------------
+SAY THIS TO MAM:
+    In a doubly linked list every node has two links: one to the next node and one to the
+    previous node.
+
+UNDERSTAND IT SIMPLY:
+    Each node knows both neighbours, so you can move forward and backward. The cost is extra
+    memory for the second link. Useful when you need to go both ways.
+
+EXAMPLE:
+    Music playlist: previous song, current song, next song.
+
+DIAGRAM (Doubly linked list: each node has a previous link and a next link.):
+    None <-> [10] <-> [20] <-> [30] <-> None
+
+
+24. Circular Linked List
+------------------------------------------------------------
+SAY THIS TO MAM:
+    In a circular linked list the last node points back to the first node, so the list forms
+    a circle.
+
+UNDERSTAND IT SIMPLY:
+    There is no end, so you can keep going round and round. Useful when things happen in
+    turns. While programming, stop when you come back to the starting node, otherwise the
+    loop never ends.
+
+EXAMPLE:
+    Board game players take turns: A, B, C, then A again.
+
+DIAGRAM (Circular linked list: the last node links back to the first node.):
+    HEAD --> [A|*] --> [B|*] --> [C|*] --> (back to A)
+
+
+25. Operations on Linked List
+------------------------------------------------------------
+SAY THIS TO MAM:
+    The main operations are creation, traversal, searching, insertion, deletion, sorting,
+    reversal, concatenation and merging.
+
+UNDERSTAND IT SIMPLY:
+    Creation: make nodes and join them. Traversal: visit every node from head to end.
+    Searching: walk and look for a value. Insertion: add a node by changing links. Deletion:
+    remove a node by making the previous node skip it. Sorting: arrange in order. Reversal:
+    flip the direction of links. Concatenation: join one list at the end of another.
+    Merging: combine two sorted lists into one sorted list.
+
+EXAMPLE:
+    Insert 20 between 10 and 30 to get 10, 20, 30.
+
+
+26. Time and Space Complexity of Linked List
+------------------------------------------------------------
+SAY THIS TO MAM:
+    Adding or removing at the start is very fast. Searching is slow because we must walk
+    node by node. Each node also needs extra memory for its link.
+
+UNDERSTAND IT SIMPLY:
+    In an array you jump straight to any position. In a linked list there are no positions,
+    so to reach the fifth node you pass the first four. But adding at the start only changes
+    the head, so it is quick.
+
+EXAMPLE:
+    Finding the fifth node: start at head and move four steps.
+
+
+27. Reversing in Groups and Finding the Middle Node
+------------------------------------------------------------
+SAY THIS TO MAM:
+    To find the middle we use two pointers, a slow one and a fast one. Group reversal means
+    reversing a fixed number of nodes at a time.
+
+UNDERSTAND IT SIMPLY:
+    Middle: two people walk on the same road. The fast one takes two steps while the slow
+    one takes one. When the fast one reaches the end, the slow one is in the middle. Group
+    reversal: cut the list into small groups (say 2 nodes) and reverse inside each group.
+
+EXAMPLE:
+    Middle of 1,2,3 is 2. Reversing in pairs: 1,2,3,4 becomes 2,1,4,3.
+
+
+28. Polynomial using Linked List
+------------------------------------------------------------
+SAY THIS TO MAM:
+    A polynomial can be stored in a linked list where each node keeps a coefficient and a
+    power.
+
+UNDERSTAND IT SIMPLY:
+    Each term becomes one node. We store only the terms that exist, so no memory is wasted
+    on missing powers. To add two polynomials, walk both lists together: if powers are
+    equal, add the coefficients; otherwise copy the term with the bigger power.
+
+EXAMPLE:
+    The term 3x squared becomes a node with coefficient 3 and power 2.
+
+
+29. Generalized Linked List and Multivariable Polynomials
+------------------------------------------------------------
+SAY THIS TO MAM:
+    A generalized linked list is a list in which an item can itself be another list.
+
+UNDERSTAND IT SIMPLY:
+    A normal linked list holds simple values. A generalized list can hold a list inside a
+    list, like folders inside folders. This helps store a polynomial with more than one
+    variable (x, y, z), because each variable part can sit in its own sub-list.
+
+EXAMPLE:
+    A, then sub-list B and C, is written A, (B, C).
+
+
+30. Blockchain as a Linked Data Structure
+------------------------------------------------------------
+SAY THIS TO MAM:
+    Blockchain is a chain of blocks where every block stores the hash (fingerprint) of the
+    previous block. This stored hash is called the previous hash.
+
+UNDERSTAND IT SIMPLY:
+    Each block holds data and the fingerprint of the block before it, so blocks are linked
+    like a linked list. If someone secretly changes an old block, its fingerprint changes
+    and the next block no longer matches. So the chain shows that something was tampered
+    with.
+
+EXAMPLE:
+    Block 3 stores the fingerprint of Block 2. Change Block 2 and Block 3 no longer matches.
+
+DIAGRAM (Each block stores the fingerprint (hash) of the block before it.):
+    [Block 1] --> [Block 2] --> [Block 3]
+
+
+31. Applications of Linked List
+------------------------------------------------------------
+SAY THIS TO MAM:
+    Linked lists are used where data changes often and we need easy insertion and deletion.
+
+UNDERSTAND IT SIMPLY:
+    Nodes can be added or removed without shifting everything, so linked lists suit things
+    that keep growing and shrinking.
+
+EXAMPLE:
+    Music playlist, browser back and forward, undo feature, polynomial addition.
+
+
+32. Array vs Linked List
+------------------------------------------------------------
+SAY THIS TO MAM:
+    An array gives fast access by position but has fixed size. A linked list grows easily
+    and has quick insertion and deletion but slow access.
+
+UNDERSTAND IT SIMPLY:
+    Array is numbered lockers: reach any locker directly, but adding one in the middle is
+    hard. Linked list is a treasure hunt: adding a clue is easy, but reaching the tenth clue
+    takes ten steps. A linked list also needs extra memory for links. Use an array when size
+    is known and you need fast access; use a linked list when data keeps changing.
+
+EXAMPLE:
+    Array for marks of 60 students. Linked list for a changing playlist.
+
+
+
+######################################################################
+  STACK
+######################################################################
+
+33. Stack (LIFO)
+------------------------------------------------------------
+SAY THIS TO MAM:
+    A stack is a data structure where items are added and removed from the same end, called
+    the top. Last In, First Out.
+
+UNDERSTAND IT SIMPLY:
+    Think of a pile of plates. You put a plate on top and take a plate from the top. You
+    cannot pull one from the middle. This rule is LIFO.
+
+EXAMPLE:
+    Plate placed last is picked first.
+
+DIAGRAM (Stack: add and remove only at the TOP. Last in, first out.):
+    |  30  |  <-- TOP
+    |  20  |
+    |  10  |
+    +------+
+
+
+34. Stack Operations
+------------------------------------------------------------
+SAY THIS TO MAM:
+    The main stack operations are init, push, pop, peek, isEmpty and isFull.
+
+UNDERSTAND IT SIMPLY:
+    init: start with an empty stack. push: put an item on top. pop: remove the top item.
+    peek: look at the top without removing it. isEmpty: is the stack empty? isFull: is there
+    no more space (fixed-size stack only)? Popping from an empty stack is an error called
+    underflow. All these operations are very fast because they only touch the top.
+
+EXAMPLE:
+    Push 10, push 20, pop: 20 comes out.
+
+
+35. Stack Implementation: Static vs Dynamic
+------------------------------------------------------------
+SAY THIS TO MAM:
+    A static stack uses an array of fixed size. A dynamic stack uses a linked list and grows
+    as needed.
+
+UNDERSTAND IT SIMPLY:
+    Static (array): simple and fast, but the size is fixed so it can become full (overflow).
+    Dynamic (linked list): no fixed limit, memory used only when needed, but each node needs
+    extra space for its link.
+
+EXAMPLE:
+    Array stack of size 5 holds 5 items. A linked-list stack keeps growing.
+
+
+36. Applications of Stack
+------------------------------------------------------------
+SAY THIS TO MAM:
+    A stack is used wherever the latest thing must be handled first.
+
+UNDERSTAND IT SIMPLY:
+    Undo and redo, browser back, checking brackets, converting expressions, and remembering
+    function calls all use stacks.
+
+EXAMPLE:
+    Ctrl+Z undoes your last action first.
+
+
+37. Infix, Prefix, Postfix: Conversion and Evaluation
+------------------------------------------------------------
+SAY THIS TO MAM:
+    Infix puts the operator between values, prefix puts it before, postfix puts it after. A
+    stack is used to convert and evaluate them.
+
+UNDERSTAND IT SIMPLY:
+    Humans write infix (A + B). Computers find postfix easier because it needs no brackets
+    and no priority rules. To evaluate postfix: read left to right. If it is a number, push
+    it. If it is an operator, pop two numbers, do the operation, push the answer back. The
+    one number left at the end is the answer.
+
+EXAMPLE:
+    Postfix 2 3 +: push 2, push 3, see plus, pop both, push 5. Answer is 5.
+
+DIAGRAM (Evaluating a postfix expression with a stack.):
+    1. Postfix: 2 3 +
+       |
+       v
+    2. Read 2: push it. Read 3: push it
+       |
+       v
+    3. See +: pop 3 and 2, add them, get 5
+       |
+       v
+    4. Push 5. Stack has 5 = the answer
+
+
+38. Backtracking: 4-Queens Problem
+------------------------------------------------------------
+SAY THIS TO MAM:
+    Backtracking means trying a choice, and if it fails, going back and trying another. A
+    stack remembers earlier choices.
+
+UNDERSTAND IT SIMPLY:
+    We must place 4 queens on a 4 by 4 board so that no queen attacks another. Place a queen
+    in a safe square and go to the next row. If stuck, remove the last queen (pop) and try
+    another square. Like a maze: at a dead end, return to the last turning and take another
+    path.
+
+EXAMPLE:
+    A queen placed in a bad square is removed and the next square is tried.
+
+
+39. Monotonic Stack and Next Greater Element
+------------------------------------------------------------
+SAY THIS TO MAM:
+    A monotonic stack keeps its items always in increasing or decreasing order. It is used
+    to find the next bigger item for each item.
+
+UNDERSTAND IT SIMPLY:
+    Problem: for every number, find the first bigger number to its right. Scan the list
+    using a stack. If the new number is bigger than the top, we found the next greater
+    element of the top, so pop it. Each number is handled only once, so it is fast.
+
+EXAMPLE:
+    In 2,1,4 the next greater of 2 is 4 and of 1 is 4.
+
+
+40. Undo/Redo and Browser History
+------------------------------------------------------------
+SAY THIS TO MAM:
+    Undo/redo and browser history are done using two stacks.
+
+UNDERSTAND IT SIMPLY:
+    One stack for the past and one for the future. An action goes to the undo stack. Undo
+    moves the top item to the redo stack. Redo moves it back. The browser back button moves
+    the current page to the forward stack.
+
+EXAMPLE:
+    Visit A, B, C. Press back: C goes to the forward stack and you see B.
+
+DIAGRAM (Browser history uses two stacks: back and forward.):
+    1. Visit pages A, B, C (you are on C)
+       |
+       v
+    2. Press Back: C moves to the forward stack
+       |
+       v
+    3. You now see B
+       |
+       v
+    4. Press Forward: C comes back
+
+
+
+######################################################################
+  QUEUE
+######################################################################
+
+41. Queue (FIFO)
+------------------------------------------------------------
+SAY THIS TO MAM:
+    A queue is a data structure where items are added at the rear (back) and removed from
+    the front. First In, First Out.
+
+UNDERSTAND IT SIMPLY:
+    A queue is a line at a ticket counter. New people join at the back and the first person
+    is served first. It is the opposite of a stack.
+
+EXAMPLE:
+    People waiting at a ticket counter.
+
+DIAGRAM (Queue: add at the REAR, remove from the FRONT. First in, first out.):
+    OUT <-- [10] [20] [30] <-- IN
+             FRONT           REAR
+
+
+42. Queue Operations
+------------------------------------------------------------
+SAY THIS TO MAM:
+    The main queue operations are init, enqueue, dequeue, peek, isEmpty and isFull.
+
+UNDERSTAND IT SIMPLY:
+    init: start an empty queue. enqueue: add at the rear. dequeue: remove from the front.
+    peek: look at the front item. isEmpty: is nobody in the queue? isFull: is there no more
+    space? These operations are fast because they only touch the front or the rear.
+
+EXAMPLE:
+    Enqueue 10, enqueue 20, dequeue: 10 comes out first.
+
+
+43. Stack vs Queue
+------------------------------------------------------------
+SAY THIS TO MAM:
+    A stack works at one end and follows LIFO. A queue works at two ends and follows FIFO.
+
+UNDERSTAND IT SIMPLY:
+    In a stack, insert and remove both happen at the top, so the newest leaves first. In a
+    queue, items enter at the rear and leave from the front, so the oldest leaves first.
+
+EXAMPLE:
+    Pile of plates is a stack. Ticket line is a queue.
+
+
+44. Queue Implementation: Static vs Dynamic
+------------------------------------------------------------
+SAY THIS TO MAM:
+    A static queue uses a fixed-size array. A dynamic queue uses a linked list and can grow.
+
+UNDERSTAND IT SIMPLY:
+    Static queue is simple but has a size limit. Dynamic queue has no limit but uses extra
+    memory for links. Overflow means adding to a full queue. Underflow means removing from
+    an empty queue. Always check before adding and before removing.
+
+EXAMPLE:
+    A queue of size 2 cannot accept a third person: overflow.
+
+
+45. Types of Queue
+------------------------------------------------------------
+SAY THIS TO MAM:
+    The types are linear queue, circular queue, priority queue and double-ended queue
+    (deque).
+
+UNDERSTAND IT SIMPLY:
+    Linear: normal line, first come first served. Circular: the end joins the start, so
+    freed places in front are reused and no space is wasted. Priority: each item has a
+    priority and the most important leaves first. Deque: add and remove at both front and
+    rear.
+
+EXAMPLE:
+    Ticket line, music player buffer, hospital emergency room, browser tabs.
+
+
+46. Round Robin Scheduling
+------------------------------------------------------------
+SAY THIS TO MAM:
+    Round Robin gives every task a fixed time turn, and an unfinished task goes to the end
+    of the queue.
+
+UNDERSTAND IT SIMPLY:
+    Operating systems use it to share the CPU fairly. A queue holds the tasks. The first
+    task runs for a fixed time, say 2 seconds. If not finished, it goes to the back and the
+    next task gets a turn. Nobody waits forever.
+
+EXAMPLE:
+    Tasks A, B, C each run 2 seconds in turn until all are done.
+
+DIAGRAM (Round robin: A runs its turn, then goes to the back of the line: B, C, A ...):
+    OUT <-- [A] [B] [C] <-- IN
+             FRONT         REAR
+
+
+47. AI-Based Task Management
+------------------------------------------------------------
+SAY THIS TO MAM:
+    Task managers use a stack to handle the latest task first and a queue to handle tasks in
+    order of arrival.
+
+UNDERSTAND IT SIMPLY:
+    With a stack, the most recent job goes first, like undo. With a queue, jobs go in the
+    order they came, like requests to a server. An AI scheduler can also use a priority
+    queue to handle urgent tasks first.
+
+EXAMPLE:
+    To-do app: urgent tasks first, normal tasks in the order added.
+
+
+
+######################################################################
+  TREES
+######################################################################
+
+48. Tree and Basic Terms
+------------------------------------------------------------
+SAY THIS TO MAM:
+    A tree is a data structure arranged in levels like a family tree, with a top node called
+    the root and nodes joined as parents and children.
+
+UNDERSTAND IT SIMPLY:
+    Unlike a list, a tree is not a straight line. Root: top node. Parent: a node with
+    children below it. Child: a node below another. Leaf: a node with no children. Degree:
+    number of children of a node. Level: layer of a node counted from the root. Height:
+    steps from the root down to the deepest leaf.
+
+EXAMPLE:
+    Root 10 with children 5 and 15: two leaves and height one.
+
+DIAGRAM (A is the root. D, E, F are leaves (no children). B and C are children of A.):
+    A
+    +-- B
+    |   +-- D
+    |   +-- E
+    +-- C
+        +-- F
+    (top = root; indented lines are children)
+
+
+49. Types of Binary Trees
+------------------------------------------------------------
+SAY THIS TO MAM:
+    A binary tree is a tree in which every node has at most two children, called left and
+    right.
+
+UNDERSTAND IT SIMPLY:
+    Skewed: all nodes go to one side, like a straight line. Strictly binary: every node has
+    either 0 or 2 children. Full: all levels completely filled. Complete: all levels filled
+    except maybe the last, filled from the left. Expression tree: operators inside, numbers
+    as leaves. Binary search tree: smaller on the left, bigger on the right.
+
+EXAMPLE:
+    Expression tree for 2 + 3: plus at the root, 2 and 3 as leaves.
+
+
+50. Representation of Binary Trees
+------------------------------------------------------------
+SAY THIS TO MAM:
+    A binary tree can be stored in two ways: static using an array, and dynamic using linked
+    nodes.
+
+UNDERSTAND IT SIMPLY:
+    Array: nodes are written level by level from left to right, and position tells parent
+    and child. Simple, but wastes space if the tree is not complete. Linked: each node has
+    data, a left link and a right link. Uses memory only for nodes that exist.
+
+EXAMPLE:
+    Array 10, 5, 15 means root 10, left child 5, right child 15.
+
+DIAGRAM (The tree.):
+    10
+    +-- 5
+    +-- 15
+    (top = root; indented lines are children)
+
+DIAGRAM (The same tree in an array: level by level from left to right.):
+    [10] [5] [15]
+     0    1   2     (index)
+
+
+51. Binary Search Tree (BST) and Operations
+------------------------------------------------------------
+SAY THIS TO MAM:
+    A BST is a binary tree where smaller values are on the left of a node and bigger values
+    are on the right.
+
+UNDERSTAND IT SIMPLY:
+    Searching: compare with root; smaller go left, bigger go right. Insertion: search for
+    the right place and add the value as a new leaf. Deletion: a leaf is simply removed; a
+    node with one child is replaced by that child; a node with two children is replaced by
+    the next bigger value, and then that one is removed.
+
+EXAMPLE:
+    Root 20, left 10, right 30. Insert 25: right of 20, then left of 30.
+
+DIAGRAM (BST: smaller values on the left, bigger on the right.):
+    20
+    +-- 10
+    |   +-- 5
+    |   +-- 15
+    +-- 30
+        +-- 25
+        +-- 35
+    (top = root; indented lines are children)
+
+
+52. Tree Traversals
+------------------------------------------------------------
+SAY THIS TO MAM:
+    Traversal means visiting every node once. Types: preorder, inorder, postorder and level-
+    order.
+
+UNDERSTAND IT SIMPLY:
+    Preorder: Root, Left, Right. Inorder: Left, Root, Right (gives sorted values in a BST).
+    Postorder: Left, Right, Root. Level-order: level by level from top, using a queue.
+
+EXAMPLE:
+    Root 2, left 1, right 3. Preorder 2,1,3. Inorder 1,2,3. Postorder 1,3,2. Level-order
+    2,1,3.
+
+
+53. Tree Operations: Counting, Copying, Mirroring
+------------------------------------------------------------
+SAY THIS TO MAM:
+    Common tree operations are counting nodes, copying a tree and mirroring a tree.
+
+UNDERSTAND IT SIMPLY:
+    Counting: visit every node and count total nodes, leaf nodes (no children) and non-leaf
+    nodes. Copying: build a new tree with the same shape and values. Mirroring: swap the
+    left and right child at every node, so the tree looks like its reflection.
+
+EXAMPLE:
+    Root with two children: 3 nodes, 2 leaves, 1 non-leaf.
+
+DIAGRAM (Original tree.):
+    1
+    +-- 2
+    +-- 3
+    (top = root; indented lines are children)
+
+DIAGRAM (Mirror: left and right swapped at every node.):
+    1
+    +-- 3
+    +-- 2
+    (top = root; indented lines are children)
+
+
+54. Heap and Heap Sort
+------------------------------------------------------------
+SAY THIS TO MAM:
+    A heap is a complete binary tree where every parent is bigger than its children (max
+    heap) or smaller (min heap). Heap Sort uses a heap to sort.
+
+UNDERSTAND IT SIMPLY:
+    In a max heap the biggest value is always at the root. Heap sort takes the root out,
+    puts it in the sorted result, fixes the heap, and repeats. In a min heap the smallest is
+    on top. Heaps are also used to build priority queues.
+
+EXAMPLE:
+    Max heap: root 9 with children 4 and 5.
+
+DIAGRAM (Max heap: every parent is bigger than its children, biggest value on top.):
+    9
+    +-- 7
+    |   +-- 3
+    |   +-- 4
+    +-- 8
+        +-- 5
+        +-- 6
+    (top = root; indented lines are children)
+
+
+55. Balanced Trees and AVL Tree
+------------------------------------------------------------
+SAY THIS TO MAM:
+    A balanced tree keeps its height small. An AVL tree is a self-balancing BST where the
+    left and right heights of any node differ by at most one.
+
+UNDERSTAND IT SIMPLY:
+    A normal BST becomes a straight line if values come in sorted order, and then searching
+    is slow. An AVL tree checks balance after every insertion and fixes it by rotation. LL
+    case: right rotation. RR case: left rotation. LR case: left then right rotation. RL
+    case: right then left rotation.
+
+EXAMPLE:
+    Insert 30, 20, 10: leans left (LL). A right rotation makes 20 the root.
+
+DIAGRAM (Leans left (LL case) - not balanced.):
+    30
+    +-- 20
+        +-- 10
+    (top = root; indented lines are children)
+
+DIAGRAM (After a right rotation - balanced.):
+    20
+    +-- 10
+    +-- 30
+    (top = root; indented lines are children)
+
+
+56. Red-Black Tree
+------------------------------------------------------------
+SAY THIS TO MAM:
+    A Red-Black tree is a self-balancing binary search tree where every node is coloured red
+    or black.
+
+UNDERSTAND IT SIMPLY:
+    The colours follow rules, for example the root is black and a red node cannot have a red
+    child. These rules keep the tree roughly balanced so search, insert and delete stay
+    fast. Just remember: balance is kept using colours.
+
+EXAMPLE:
+    Used inside many software libraries to keep sorted data.
+
+
+57. Multi-Way Search Trees, B-Tree and B+ Tree
+------------------------------------------------------------
+SAY THIS TO MAM:
+    A multi-way tree has many keys and many children in one node. B-Tree and B+ Tree are
+    balanced multi-way trees used in databases.
+
+UNDERSTAND IT SIMPLY:
+    A normal BST node has one key and two children. A multi-way node holds many keys, so the
+    tree is short and wide and needs fewer disk reads. B-Tree: balanced, all leaves at the
+    same level. B+ Tree: all real data is in the leaves and the leaves are linked in a row,
+    so reading a range is very quick.
+
+EXAMPLE:
+    A database uses a B+ Tree to find student IDs from 100 to 200 quickly.
+
+
+58. Decision Tree (AI)
+------------------------------------------------------------
+SAY THIS TO MAM:
+    A decision tree is a tree where each node asks a question, each branch is an answer, and
+    each leaf is a final decision.
+
+UNDERSTAND IT SIMPLY:
+    It works like twenty questions. Start at the root, answer a question, follow the branch,
+    and continue until you reach a leaf with the result. In AI, decision trees predict
+    things from data.
+
+EXAMPLE:
+    Is attendance above 75 percent? Yes goes to Pass. No goes to check the marks.
+
+DIAGRAM (Each node asks a question, each leaf is a decision.):
+    Attendance above 75%?
+    +-- Pass
+    +-- Check marks
+    (top = root; indented lines are children)
+
+
+59. Merkle Tree (Blockchain)
+------------------------------------------------------------
+SAY THIS TO MAM:
+    A Merkle tree is a tree of hashes where the top hash (root hash) represents all the data
+    below it.
+
+UNDERSTAND IT SIMPLY:
+    Each leaf holds the hash (fingerprint) of one data item, like a transaction. Each parent
+    holds a hash made from its two children. At the top is one root hash. If even one
+    transaction changes, hashes above it change, so the change is detected quickly without
+    checking all the data.
+
+EXAMPLE:
+    Change one transaction in a block and the root hash no longer matches.
+
+DIAGRAM (Leaves hold fingerprints of data. Parents hold fingerprints of their children.):
+    Root hash
+    +-- Hash 1+2
+    |   +-- Hash 1
+    |   +-- Hash 2
+    +-- Hash 3+4
+        +-- Hash 3
+        +-- Hash 4
+    (top = root; indented lines are children)
+
+
+
+######################################################################
+  GRAPHS
+######################################################################
+
+60. Graph, Vertex, Edge and Basic Terms
+------------------------------------------------------------
+SAY THIS TO MAM:
+    A graph is a set of vertices (points) joined by edges (lines).
+
+UNDERSTAND IT SIMPLY:
+    A vertex is an object like a city. An edge is a connection like a road. Directed graph:
+    edges have arrows, one way only. Undirected: edges go both ways. Weighted: each edge has
+    a value like distance or cost. Degree: number of edges touching a vertex (indegree
+    incoming, outdegree outgoing). Path: a route from one vertex to another. Cycle: a path
+    that returns to where it started.
+
+EXAMPLE:
+    Cities are vertices, roads are edges, distances are weights.
+
+DIAGRAM (Vertices A, B, C, D (points). Edges are the lines joining them.):
+    A connects to: B, C
+    B connects to: A, D
+    C connects to: A, D
+    D connects to: B, C
+
+
+61. Graph Representation
+------------------------------------------------------------
+SAY THIS TO MAM:
+    A graph can be stored as an adjacency matrix, adjacency list, inverse adjacency list or
+    adjacency multi-list.
+
+UNDERSTAND IT SIMPLY:
+    Matrix: a square table with a row and column for each vertex, with 1 where two vertices
+    are connected. List: for each vertex, keep a list of its neighbours; saves memory when
+    edges are few. Inverse list: for each vertex, list the edges coming into it. Multi-list:
+    each edge is stored only once and shared by both its vertices.
+
+EXAMPLE:
+    A connects to B and C. List: A has B and C. Matrix: row A has 1 under B and C.
+
+DIAGRAM (Adjacency matrix: 1 means the two vertices are connected.):
+        A  B  C  D
+    A   0  1  1  0
+    B   1  0  0  1
+    C   1  0  0  1
+    D   0  1  1  0
+
+DIAGRAM (Adjacency list: each vertex lists its neighbours.):
+    A --> B --> C --> None
+    B --> A --> D --> None
+    C --> A --> D --> None
+    D --> B --> C --> None
+
+
+62. BFS and DFS
+------------------------------------------------------------
+SAY THIS TO MAM:
+    BFS (Breadth-First Search) visits nearest vertices first using a queue. DFS (Depth-First
+    Search) goes as deep as possible on one path first using a stack or recursion.
+
+UNDERSTAND IT SIMPLY:
+    BFS is like ripples in water: all neighbours first, then neighbours of neighbours, level
+    by level. DFS is like exploring a maze: go along one path to the dead end, come back and
+    try the next. Both visit every vertex once and remember visited vertices.
+
+EXAMPLE:
+    BFS finds the nearest friends first. DFS explores one full path in a maze.
+
+DIAGRAM (BFS from A visits A, B, C, D (nearest first). DFS from A may visit A, B, D, C (deep first).):
+    A connects to: B, C
+    B connects to: A, D
+    C connects to: A, D
+    D connects to: B, C
+
+
+63. Topological Sorting
+------------------------------------------------------------
+SAY THIS TO MAM:
+    Topological sorting arranges the tasks of a directed graph so that every task comes
+    after the tasks it depends on. The graph must have no cycle.
+
+UNDERSTAND IT SIMPLY:
+    You must learn Python before Data Structures, and Data Structures before Algorithms.
+    Topological sort gives a correct study order. If A needs B and B needs A (a cycle), no
+    order is possible.
+
+EXAMPLE:
+    Python, then Data Structures, then Algorithms.
+
+DIAGRAM (An arrow means "must come before". Correct study order: left to right.):
+    Python connects to: Data Structures
+    Data Structures connects to: Algorithms
+    Algorithms connects to: (nothing)
+
+
+64. Minimum Spanning Tree: Prim and Kruskal
+------------------------------------------------------------
+SAY THIS TO MAM:
+    A minimum spanning tree connects all vertices with the smallest total cost and no cycle.
+    Prim and Kruskal are two methods to find it.
+
+UNDERSTAND IT SIMPLY:
+    Imagine connecting all offices with cable of least total length. Prim: start at one
+    office and keep adding the cheapest cable that reaches a new office. Kruskal: sort all
+    cables from cheapest to costliest and keep picking the cheapest one that does not form a
+    loop. Both are greedy: they always take the best choice available at that moment.
+
+EXAMPLE:
+    Connect five offices with the least total cable.
+
+DIAGRAM (Numbers are cable lengths. Minimum spanning tree picks A-C (1), C-B (2), B-D (5): total 8.):
+    A connects to: B(4), C(1)
+    B connects to: A(4), C(2), D(5)
+    C connects to: A(1), B(2), D(8)
+    D connects to: B(5), C(8)
+
+
+65. Dijkstra's Algorithm
+------------------------------------------------------------
+SAY THIS TO MAM:
+    Dijkstra's algorithm finds the shortest path from one starting vertex to all other
+    vertices. It needs non-negative weights.
+
+UNDERSTAND IT SIMPLY:
+    It is what a map app does. Start at your location with distance zero. Always pick the
+    nearest unvisited place and update its neighbours' distances if a shorter route is
+    found. Continue until all places are done.
+
+EXAMPLE:
+    Shortest routes from Pune to all other cities.
+
+DIAGRAM (Dijkstra from A: C = 1, B = 3 (via C), D = 8 (via C and B).):
+    A connects to: B(4), C(1)
+    B connects to: A(4), C(2), D(5)
+    C connects to: A(1), B(2), D(8)
+    D connects to: B(5), C(8)
+
+
+66. Floyd-Warshall Algorithm
+------------------------------------------------------------
+SAY THIS TO MAM:
+    Floyd-Warshall finds the shortest path between every pair of vertices.
+
+UNDERSTAND IT SIMPLY:
+    Dijkstra gives shortest paths from one place. Floyd-Warshall gives a full table for all
+    pairs of places. It tries each vertex as a possible stop in between and checks if the
+    route becomes shorter. It uses dynamic programming: it reuses earlier answers.
+
+EXAMPLE:
+    A table of shortest distances between every pair of cities.
+
+
+
+######################################################################
+  HASHING
+######################################################################
+
+67. Hashing: Basic Terms
+------------------------------------------------------------
+SAY THIS TO MAM:
+    Hashing finds data very quickly by turning the key into a position in a table using a
+    hash function.
+
+UNDERSTAND IT SIMPLY:
+    Hash table: where data is stored. Hash function: the rule that turns a key into a
+    position. Bucket: one slot of the table. Hash address: the position given by the
+    function. Collision: two keys get the same position. Overflow: a bucket is full.
+    Collisions are handled by chaining (a small list in the bucket) or probing (find another
+    empty place).
+
+EXAMPLE:
+    Rule: last digit. Keys 23 and 33 both go to place 3: collision.
+
+DIAGRAM (Keys 23 and 33 both give place 3: that is a collision.):
+    1. Key = 23
+       |
+       v
+    2. Hash function (take the last digit)
+       |
+       v
+    3. Place 3 in the hash table
+
+
+68. Hash Functions: Division, Mid-Square, Folding
+------------------------------------------------------------
+SAY THIS TO MAM:
+    These are three methods to make a hash address.
+
+UNDERSTAND IT SIMPLY:
+    Division: divide the key by the table size and use the remainder. Mid-square: multiply
+    the key by itself and take the middle digits. Folding: cut the key into parts and add
+    them. A good hash function is quick and spreads keys evenly so collisions are few.
+
+EXAMPLE:
+    Folding key 1234: add 12 and 34 to get 46.
+
+
+69. Locality-Sensitive Hashing (LSH)
+------------------------------------------------------------
+SAY THIS TO MAM:
+    LSH is hashing in which similar items are likely to go to the same bucket.
+
+UNDERSTAND IT SIMPLY:
+    A normal hash function tries to separate items. LSH does the opposite on purpose: things
+    that look alike get the same hash, so to find similar items we check only one bucket
+    instead of everything. Used in similarity search and AI data retrieval.
+
+EXAMPLE:
+    Finding similar photos or similar documents quickly.
+
+
+70. SHA-256 (Cryptographic Hash)
+------------------------------------------------------------
+SAY THIS TO MAM:
+    SHA-256 turns any data into a fixed-length fingerprint of 256 bits.
+
+UNDERSTAND IT SIMPLY:
+    The same data always gives the same fingerprint, and even a tiny change gives a
+    completely different one. You cannot get the original data back from the fingerprint. So
+    it is used to check that data is not changed, and in blockchain.
+
+EXAMPLE:
+    Compare the fingerprint of a downloaded file with the original to check it is safe.
+
+
+71. Applications of Graphs and Hashing
+------------------------------------------------------------
+SAY THIS TO MAM:
+    Graphs and hashing are used in social networks, recommendations, fraud detection,
+    databases and caching.
+
+UNDERSTAND IT SIMPLY:
+    Graphs: social networks (people are vertices, friendships are edges), knowledge graphs,
+    graph neural networks, recommendation systems, fraud detection. Hashing: database
+    indexing, caching, fast retrieval.
+
+EXAMPLE:
+    Friend suggestions use graphs. Fast login lookup uses hashing.
+
